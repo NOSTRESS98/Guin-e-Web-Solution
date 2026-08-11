@@ -1,0 +1,118 @@
+/* ===== FILIALE BANNER ICON ===== */
+.filiale-banner-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 20px;
+    background: rgba(245, 183, 0, 0.12);
+    border: 3px solid rgba(245, 183, 0, 0.45);
+    backdrop-filter: blur(5px);
+}
+
+.filiale-banner-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.filiale-detail-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.filiale-detail-img img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #1e3552;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+    display: block;
+}
+
+.digital-banner { background: linear-gradient(135deg, #0b1929 0%, #1a3050 100%); }
+.studio-banner { background: linear-gradient(135deg, #0e1e35 0%, #1a3050 100%); }
+.crea-banner { background: linear-gradient(135deg, #0b1929 0%, #16283f 100%); }
+.tech-banner { background: linear-gradient(135deg, #0e1e35 0%, #1a3050 100%); }
+.academy-banner { background: linear-gradient(135deg, #0b1929 0%, #16283f 100%); }
+
+.filiale-page-content {
+    padding: 100px 0;
+}
+
+.filiale-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.filiale-intro h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.filiale-intro p {
+    color: #9fb0c5;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.services-grid-page {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.service-card-page {
+    display: block;
+    background: #16283f;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #1e3552;
+    text-decoration: none;
+    color: inherit;
+}
+
+.service-card-page:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    border-color: #f5b700;
+}
+
+.service-card-page i {
+    font-size: 2.5rem;
+    color: #f5b700;
+    margin-bottom: 15px;
+}
+
+.service-card-page h3 {
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.service-card-page p {
+    color: #9fb0c5;
+    font-size: 0.95rem;
+}
+
+.cta-filiale {
+    text-align: center;
+    background: #0e1e35;
+    padding: 50px;
+    border-radius: 12px;
+    border: 1px solid #1e3552;
+}
+
+.cta-filiale h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
